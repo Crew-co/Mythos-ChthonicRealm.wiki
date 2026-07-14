@@ -5,7 +5,8 @@
 Story #7 — the era **`the-abduction *(spliced in after `olympian-order`)*`**, which hands on to **`theft-of-fire`**.
 
 ```kotlin
-compileOnly("net.crewco:mythos-addon-api:0.1.0")
+compileOnly("net.crewco:mythos-addon-api:0.1.3")
+compileOnly("net.crewco:olympian-order:0.1.1") Adds the Olympian seat class
 ```
 
 ## The mechanic worth knowing
